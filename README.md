@@ -1,8 +1,8 @@
 # 👨🏻‍💻 Thiago Kenji Uemura
 
-[cite_start]**`Desenvolvedor Back-End Júnior`** [cite: 4]
+**`Desenvolvedor Back-End Júnior`**
 
-Olá! [cite_start]Sou o Thiago, desenvolvedor com foco em **Back-End** e formação em **Game Design**[cite: 4, 8]. [cite_start]Atualmente, aprofundo meus conhecimentos em Engenharia de Software na **42 São Paulo** e em ADS na **Estácio**[cite: 12, 13]. [cite_start]Sou apaixonado por resolver problemas complexos através de lógica de programação e estruturas de dados, sempre buscando criar soluções eficientes e bem estruturadas[cite: 5, 6].
+Olá! Sou o Thiago, desenvolvedor com foco em **Back-End** e formação em **Game Design**. Atualmente, aprofundo meus conhecimentos em Engenharia de Software na **42 São Paulo** e em ADS na **Estácio**. Sou apaixonado por resolver problemas complexos através de lógica de programação e estruturas de dados, sempre buscando criar soluções eficientes e bem estruturadas.
 
 <p align="left">
     <a href="https://linkedin.com/in/thiagouemura" target="_blank">
@@ -25,7 +25,7 @@ Olá! [cite_start]Sou o Thiago, desenvolvedor com foco em **Back-End** e formaç
 
 ### 🤖 Linguagens e Tecnologias
 
-[cite_start]Possuo experiência prática no desenvolvimento de sistemas e APIs, transitando entre linguagens de baixo nível e frameworks modernos: [cite: 17, 18, 19]
+Possuo experiência prática no desenvolvimento de sistemas e APIs, transitando entre linguagens de baixo nível e frameworks modernos:
 
 <p align="left">
 <img align="left" alt="C" title="C" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" style="padding-right: 10px;"/>
@@ -43,10 +43,10 @@ Olá! [cite_start]Sou o Thiago, desenvolvedor com foco em **Back-End** e formaç
 
 ### 🚀 Experiência e Foco Técnico
 
-* [cite_start]**Sistemas de Baixo Nível:** Desenvolvimento em C com foco em gerenciamento de memória e estruturas de dados na 42 SP[cite: 17].
-* [cite_start]**Back-End & APIs:** Construção de aplicações e APIs REST modulares com Node.js e TypeScript[cite: 18, 19].
-* [cite_start]**Game Development:** Desenvolvimento de mecânicas em C# e Unity aplicadas à POO[cite: 19].
-* [cite_start]**Soft Skills:** Raciocínio lógico, aprendizado rápido e organização[cite: 33].
+* **Sistemas de Baixo Nível:** Desenvolvimento em C com foco em gerenciamento de memória e estruturas de dados na 42 SP.
+* **Back-End & APIs:** Construção de aplicações e APIs REST modulares com Node.js e TypeScript.
+* **Game Development:** Desenvolvimento de mecânicas em C# e Unity aplicadas à POO.
+* **Soft Skills:** Raciocínio lógico, aprendizado rápido e organização.
 
 ---
 
@@ -72,5 +72,5 @@ Olá! [cite_start]Sou o Thiago, desenvolvedor com foco em **Back-End** e formaç
 <br clear="both"/>
 
 ---
-* [cite_start]**Atualmente estudando:** C++ [cite: 30]
-* [cite_start]**Idiomas:** Inglês fluente / avançado (nível C2) [cite: 31]
+* **Atualmente estudando:** C++
+* **Idiomas:** Inglês fluente / avançado (nível C2)
